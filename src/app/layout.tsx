@@ -38,8 +38,8 @@ export default function RootLayout({
           href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
           rel="stylesheet"
         />
-        <script src="/auth-gate.js?v=20261211" />
-        <script src="/zavi-shield.js?v=20261211" />
+        <script src="/auth-gate.js?v=20261211b" />
+        <script src="/zavi-shield.js?v=20261211b" />
       </head>
       <body className="font-body antialiased">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
