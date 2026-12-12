@@ -39,7 +39,7 @@ export default function RootLayout({
           rel="stylesheet"
         />
         <script src="/auth-gate.js?v=20261211b" />
-        <script src="/zavi-shield.js?v=20261211b" />
+        <script src="/zavi-shield.js?v=20261211c" />
       </head>
       <body className="font-body antialiased">
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
